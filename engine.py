@@ -3,7 +3,7 @@ import os, json, numpy as np, pandas as pd, requests
 from sklearn.linear_model import Ridge
 
 def load():
-    d="data/"; r=lambda f,**k: pd.read_csv(d+f,**k)
+    d=""; r=lambda f,**k: pd.read_csv(d+f,**k)
     return dict(skus=r("skus.csv"),sup=r("suppliers.csv"),dem=r("demand_weekly.csv",parse_dates=["week"]),
                 inv=r("inventory.csv"),po=r("purchase_orders.csv",parse_dates=["order_date","promised_date","received_date"]))
 
