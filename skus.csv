@@ -1,0 +1,25 @@
+sku,name,category,supplier_id,unit_cost,base_weekly,lead_time_days
+SKU001,Steel Sheet 2mm,Metals,S01,52,1800,9
+SKU002,Aluminium Bar 40mm,Metals,S04,190,900,12
+SKU003,Copper Wire 2.5mm,Metals,S04,340,700,12
+SKU004,Brass Fitting,Metals,S01,45,1200,9
+SKU005,Bearing 6204,Mechanical,S03,120,1500,21
+SKU006,Gearbox Housing,Mechanical,S04,860,220,12
+SKU007,Servo Motor 750W,Mechanical,S03,5400,60,21
+SKU008,Drive Belt,Mechanical,S04,95,800,12
+SKU009,PLC Controller,Electronics,S02,9800,35,28
+SKU010,PCB Assembly,Electronics,S02,640,400,28
+SKU011,Proximity Sensor,Electronics,S05,780,300,24
+SKU012,Power Relay,Electronics,S07,210,650,18
+SKU013,Cable Harness,Electronics,S07,310,520,18
+SKU014,LED Indicator,Electronics,S07,18,3000,18
+SKU015,ABS Granules (kg),Polymers,S01,165,2200,9
+SKU016,Nylon Gear Blank,Polymers,S01,70,1000,9
+SKU017,Rubber Gasket,Polymers,S01,22,2800,9
+SKU018,PVC Conduit,Polymers,S06,38,1500,7
+SKU019,Hydraulic Valve,Hydraulics,S07,2300,90,18
+SKU020,Hydraulic Hose,Hydraulics,S03,410,280,21
+SKU021,Pump Seal Kit,Hydraulics,S07,260,350,18
+SKU022,Fasteners M8 (box),Consumables,S06,150,1400,7
+SKU023,Cutting Oil (L),Consumables,S06,210,600,7
+SKU024,Packaging Carton,Consumables,S08,14,3500,22

@@ -1,0 +1,9 @@
+supplier_id,supplier,country,lead_time_days,base_on_time,base_defect,price_index
+S01,Precision Alloys Pune,India,9,0.94,0.012,1.0
+S02,Shenzhen MicroTech,China,28,0.81,0.031,0.82
+S03,Bavaria Drive Systems,Germany,21,0.92,0.009,1.25
+S04,Chennai Castings,India,12,0.88,0.022,0.95
+S05,Nippon Sensors,Japan,24,0.96,0.006,1.3
+S06,Gujarat Polymers,India,7,0.9,0.018,0.9
+S07,Texas Electronics,USA,18,0.85,0.015,1.15
+S08,Vietnam Wiring Co,Vietnam,22,0.78,0.04,0.78
